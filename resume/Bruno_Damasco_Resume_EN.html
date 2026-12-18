@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bruno Eduardo Damasco Sabriano da Silva — Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 8.5mm 11.5mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      color: #1a1a1a;
+      background: #ffffff;
+      font-size: 8.65pt;
+      line-height: 1.25;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 187mm;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      margin-bottom: 5px;
+      padding-bottom: 4.5px;
+      border-bottom: 1.8px solid #1a1a1a;
+    }
+
+    .header h1 {
+      font-size: 15.5pt;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      color: #0f172a;
+      margin-bottom: 2px;
+    }
+
+    .contact-line {
+      font-size: 8.3pt;
+      color: #334155;
+      line-height: 1.3;
+    }
+
+    .contact-line a {
+      color: #1e3a5f;
+      text-decoration: none;
+    }
+
+    .sep {
+      margin: 0 5px;
+      color: #94a3b8;
+    }
+
+    /* Sections */
+    .section {
+      margin-top: 5.5px;
+    }
+
+    .section-title {
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: #1e3a5f;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 1px;
+      margin-bottom: 3.5px;
+    }
+
+    p {
+      margin-bottom: 2px;
+    }
+
+    /* Skills table */
+    .skills-grid {
+      display: table;
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .skill-row {
+      display: table-row;
+    }
+
+    .skill-label {
+      display: table-cell;
+      width: 146px;
+      font-weight: 700;
+      color: #0f172a;
+      padding: 1px 6px 1px 0;
+      vertical-align: top;
+      font-size: 8.45pt;
+      white-space: nowrap;
+    }
+
+    .skill-value {
+      display: table-cell;
+      padding: 1px 0;
+      vertical-align: top;
+      font-size: 8.45pt;
+      color: #1e293b;
+    }
+
+    /* Entries */
+    .entry {
+      margin-bottom: 4px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 1px;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 8.9pt;
+      color: #0f172a;
+    }
+
+    .entry-subtitle {
+      font-weight: 600;
+      color: #1e3a5f;
+      font-size: 8.4pt;
+    }
+
+    .entry-meta {
+      font-size: 8.2pt;
+      color: #475569;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+
+    .repo-link {
+      font-weight: 500;
+      color: #1e3a5f;
+      font-size: 8.2pt;
+      text-decoration: none;
+    }
+
+    ul {
+      padding-left: 14px;
+      margin-top: 1px;
+    }
+
+    li {
+      margin-bottom: 1px;
+      font-size: 8.45pt;
+      color: #1e293b;
+    }
+
+    li strong {
+      color: #0f172a;
+    }
+
+    .inline-list p {
+      font-size: 8.45pt;
+      margin-bottom: 1.5px;
+    }
+
+    /* Footer */
+    .doc-footer {
+      margin-top: 5px;
+      padding-top: 3px;
+      border-top: 0.75px solid #cbd5e1;
+      display: flex;
+      justify-content: space-between;
+      font-size: 7.5pt;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1>BRUNO EDUARDO DAMASCO SABRIANO DA SILVA</h1>
+      <div class="contact-line">
+        Sorocaba, SP, Brazil (UTC-3)<span class="sep">|</span>+55 (15) 98808-7284<span class="sep">|</span><a href="mailto:brunodamasc03@gmail.com">brunodamasc03@gmail.com</a><br />
+        LinkedIn: <a href="https://www.linkedin.com/in/brunodamasco">linkedin.com/in/brunodamasco</a><span class="sep">|</span>GitHub: <a href="https://github.com/DamascoBruno">github.com/DamascoBruno</a><span class="sep">|</span>Portfolio: <a href="https://bruno-damasco.vercel.app">bruno-damasco.vercel.app</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-title">Summary</div>
+      <p>
+        Systems Analysis and Development undergraduate (FATEC Sorocaba) seeking a <strong>Software Engineering, Python Back-end, or Applied AI Internship</strong> (Remote or Hybrid). Analytical builder with a strong mathematical and logical foundation proven in state and national olympiads, hands-on industrial automation experience (Toyota and Schaeffler), and practical expertise architecting asynchronous FastAPI services, LLM pipelines with deterministic validation, automated evaluations, and auditable production-ready systems.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Technical Skills</div>
+      <div class="skills-grid">
+        <div class="skill-row">
+          <div class="skill-label">Languages:</div>
+          <div class="skill-value">Python (primary), SQL, TypeScript, JavaScript, C++</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Back-end &amp; APIs:</div>
+          <div class="skill-value">FastAPI, Pydantic v2, SQLAlchemy (Async), REST APIs, ARQ (Async Queues), Redis, Docker / Docker Compose, uv</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">AI &amp; Data:</div>
+          <div class="skill-value">Google Gemini SDK (google-genai), Structured Outputs, Automated Evals, Human-in-the-Loop, Telemetry / FFT, GraphQL</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Databases &amp; Storage:</div>
+          <div class="skill-value">PostgreSQL (asyncpg), SQLite (aiosqlite), SQL Server, MinIO / AWS S3 (boto3)</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Front-end &amp; Quality:</div>
+          <div class="skill-value">Next.js, React (Vite), Tailwind CSS, Pytest, Ruff, Git, GitHub Actions (CI/CD), Software Architecture</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Featured Projects</div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            DocAudit AI — AI Fiscal Document Extraction &amp; Audit Platform
+            <span class="sep">|</span>
+            <a class="repo-link" href="https://github.com/DamascoBruno/docaudit-ai">github.com/DamascoBruno/docaudit-ai</a>
+          </div>
+          <div class="entry-meta">Python / AI / Back-end</div>
+        </div>
+        <ul>
+          <li><strong>3-Layer Architecture:</strong> Separated probabilistic multimodal extraction (<strong>Google Gemini</strong> + <strong>Pydantic v2 Structured Outputs</strong> with per-field confidence and latency/token/cost observability) from a <strong>deterministic Python rule engine</strong> (CNPJ mod-11 validation, financial reconciliation, and date consistency checks).</li>
+          <li><strong>Async Pipeline &amp; Auditability:</strong> Built a <strong>FastAPI</strong> REST service with <strong>SQLAlchemy Async</strong> (PostgreSQL/SQLite), background job queues via <strong>ARQ + Redis</strong>, <strong>S3/MinIO (boto3)</strong> object storage, and a Next.js <strong>Human-in-the-Loop</strong> review workbench backed by an immutable <code>AuditLog</code> trail.</li>
+          <li><strong>Reliability &amp; DevOps:</strong> Implemented an automated <strong>AI Eval suite</strong> (100% routing accuracy and rule detection across 6 critical scenarios), <strong>Pytest</strong> test suite, <strong>Ruff</strong> linting, GitHub Actions CI, and a 6-service Docker Compose stack.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            OGASAI Engine — Predictive Industrial Telemetry &amp; Decarbonization
+            <span class="sep">|</span>
+            <a class="repo-link" href="https://github.com/DamascoBruno/OgasaiEngine">github.com/DamascoBruno/OgasaiEngine</a>
+          </div>
+          <div class="entry-meta">Python / FastAPI / Telemetry</div>
+        </div>
+        <ul>
+          <li>Engineered a <strong>FastAPI</strong>, <strong>Pydantic</strong>, and <strong>SQLite</strong> REST API coupled with a stateful <em>Physical Twin</em> simulator for offshore rotating assets, synthesizing 40-channel <strong>FFT</strong> vibration spectra (ISO 10816-3), thermodynamic CO₂ emissions tracking, and persistent work-order management.</li>
+          <li>Built a high-legibility operational HMI inspired by the <strong>ISA 101</strong> standard rendered on native HTML5 Canvas at 60 FPS.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            GitHub Profile Automation Engine
+            <span class="sep">|</span>
+            <a class="repo-link" href="https://github.com/DamascoBruno/DamascoBruno">github.com/DamascoBruno/DamascoBruno</a>
+          </div>
+          <div class="entry-meta">Python Automation / CI</div>
+        </div>
+        <ul>
+          <li>Developed a zero-dependency <strong>Python</strong> pipeline integrated with <strong>GitHub GraphQL and REST APIs</strong> (with automatic REST fallback) scheduled via GitHub Actions to aggregate 52-week metrics and dynamically render SVG cards and charts.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Experience</div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Toyota — Maintenance Apprentice <span class="entry-subtitle">| Sorocaba, Brazil</span></div>
+          <div class="entry-meta">Jan 2026 – Present</div>
+        </div>
+        <ul>
+          <li>Assembly, technical analysis, and programming of industrial robots and sensors for manufacturing workstations.</li>
+          <li>Root-cause diagnostics and troubleshooting on production lines, applying programming logic to mechatronics and industrial automation.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Schaeffler — Industrial Apprentice <span class="entry-subtitle">| Sorocaba, Brazil</span></div>
+          <div class="entry-meta">Oct 2025 – Jan 2026</div>
+        </div>
+        <ul>
+          <li>Executed high-precision industrial routines under strict technical compliance for 4 months, strengthening analytical rigor, teamwork, and continuous improvement.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">BEEM Program — Mathematics Peer Mentor <span class="entry-subtitle">| Sorocaba, Brazil</span></div>
+          <div class="entry-meta">2025 (10 months)</div>
+        </div>
+        <ul>
+          <li>Mentored ~90 high-school students preparing for state and national math olympiads (OMASP and OBMEP), sharpening clear technical communication and structured problem-solving.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Education</div>
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">B.Tech. in Systems Analysis and Development — FATEC Sorocaba <span class="entry-subtitle">| Sorocaba, Brazil</span></div>
+          <div class="entry-meta">Aug 2026 – Expected Jul 2029</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Technical Degree in Mechatronics — SENAI Santa Rosália <span class="entry-subtitle">| Sorocaba, Brazil</span></div>
+          <div class="entry-meta">Completed / In Progress</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section inline-list">
+      <div class="section-title">Honors &amp; Languages</div>
+      <p><strong>Awards:</strong> 2x Silver Medal — OMASP (São Paulo State Math Olympiad) &bull; 1x Silver Medal — OLISP (São Paulo State Logic Olympiad) &bull; 1x Bronze Medal — OBMEP (Brazilian Math Olympiad).</p>
+      <p><strong>Languages:</strong> Portuguese (Native) &bull; English (Intermediate — strong technical reading of API docs and codebases; developing spoken/written fluency).</p>
+    </section>
+
+    <footer class="doc-footer">
+      <span>Bruno Eduardo Damasco Sabriano da Silva — Resume</span>
+      <span>Page 1 of 1</span>
+    </footer>
+  </div>
+</body>
+</html>
