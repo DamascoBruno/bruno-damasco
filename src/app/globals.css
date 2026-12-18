@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #0a0a0a;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #0a0a0a;
+    color: #ffffff;
+  }
+}
+
+/* Halftone manga dot-grid patterns */
+.bg-halftone-light {
+  background-color: #ffffff;
+  background-image: radial-gradient(rgba(10, 10, 10, 0.14) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.bg-halftone-dark {
+  background-color: #0a0a0a;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Hollow outlined stroke display typography */
+.text-stroke-black {
+  color: transparent;
+  -webkit-text-stroke: 2px #0a0a0a;
+}
+
+.text-stroke-black-sm {
+  color: transparent;
+  -webkit-text-stroke: 1.4px #0a0a0a;
+}
+
+.text-stroke-white {
+  color: transparent;
+  -webkit-text-stroke: 2px #ffffff;
+}
+
+/* Neo-brutalist hard drop shadows */
+.brutal-shadow {
+  box-shadow: 6px 6px 0px 0px #0a0a0a;
+}
+
+.brutal-shadow-sm {
+  box-shadow: 4px 4px 0px 0px #0a0a0a;
+}
+
+.brutal-shadow-white {
+  box-shadow: 6px 6px 0px 0px #ffffff;
+}
+
+.brutal-shadow-white-sm {
+  box-shadow: 4px 4px 0px 0px #ffffff;
+}
+
+.brutal-shadow-crimson {
+  box-shadow: 6px 6px 0px 0px #dc2626;
+}
