@@ -52,7 +52,7 @@ export const PROFILE = {
   email: "brunodamasc03@gmail.com",
   phone: "(15) 98808-7284",
   githubUrl: "https://github.com/DamascoBruno",
-  linkedinUrl: "https://www.linkedin.com/in/bruno-d-8604642aa/",
+  linkedinUrl: "https://www.linkedin.com/in/brunodamasco/",
   resumePath: "/Bruno_Damasco_Curriculo.pdf",
   heroStats: [
     "Python & FastAPI",
