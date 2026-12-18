@@ -291,7 +291,7 @@ export const EDUCATION = [
   {
     degree: "Tecnólogo em Análise e Desenvolvimento de Sistemas",
     institution: "FATEC Sorocaba",
-    period: "Jul/2026 – Dez/2029 (Previsão)",
+    period: "Jul/2026 – Jul/2029 (Previsão)",
     focus: "Engenharia de Software, Estruturas de Dados, Bancos de Dados e Desenvolvimento Back-end.",
   },
   {
