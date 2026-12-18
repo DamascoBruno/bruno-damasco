@@ -78,8 +78,8 @@ export const PROFILE = {
     badge: "AI_AUDIT_ENGINE",
     metricLeftLabel: "Eval_Accuracy",
     metricLeftValue: "100%",
-    metricRightLabel: "Test_Suite",
-    metricRightValue: "5/5",
+    metricRightLabel: "Eval_Scenarios",
+    metricRightValue: "6/6",
     title: "DocAudit AI: Arquitetura em 3 Camadas para Auditoria Fiscal com Gemini e Python",
     excerpt:
       "Sistemas financeiros com LLMs falham silenciosamente quando confiam apenas no modelo. O DocAudit AI separa a extração multimodal probabilística (Gemini + Structured Outputs) de um motor determinístico em Python (módulo 11 de CNPJ, conciliação e Evals) com revisão Human-in-the-Loop.",
@@ -291,13 +291,13 @@ export const EDUCATION = [
   {
     degree: "Tecnólogo em Análise e Desenvolvimento de Sistemas",
     institution: "FATEC Sorocaba",
-    period: "2026 – Presente",
+    period: "Jul/2026 – Dez/2029 (Previsão)",
     focus: "Engenharia de Software, Estruturas de Dados, Bancos de Dados e Desenvolvimento Back-end.",
   },
   {
     degree: "Técnico em Mecatrônica",
     institution: "SENAI Santa Rosália",
-    period: "Concluído / Em curso",
+    period: "Jan/2026 – Dez/2027 (Em curso)",
     focus: "Automação Industrial, CLPs, Lógica de Programação, Eletrônica e Sistemas Ciberfísicos.",
   },
 ];

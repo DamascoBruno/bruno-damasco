@@ -86,7 +86,7 @@ export function Navbar() {
               className="inline-flex items-center gap-2 bg-white border-[2.5px] border-black px-4 py-2 font-mono text-xs font-bold uppercase tracking-[0.18em] text-black brutal-shadow-sm hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-none transition-all"
             >
               <span>CURRÍCULO</span>
-              <span className="text-crimson-600 text-[10px] leading-none">▼</span>
+              <span className="text-crimson-600 text-[10px] leading-none">↗</span>
             </a>
           </nav>
 
