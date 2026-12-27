@@ -54,6 +54,7 @@ export const PROFILE = {
   githubUrl: "https://github.com/DamascoBruno",
   linkedinUrl: "https://www.linkedin.com/in/brunodamasco/",
   resumePath: "/Bruno_Damasco_Curriculo.pdf",
+  resumeEnPath: "/Bruno_Damasco_Resume_EN.pdf",
   heroStats: [
     "Python & FastAPI",
     "IA + Structured Outputs",
@@ -79,12 +80,12 @@ export const PROFILE = {
     metricLeftLabel: "Eval_Accuracy",
     metricLeftValue: "100%",
     metricRightLabel: "Eval_Scenarios",
-    metricRightValue: "6/6",
+    metricRightValue: "7/7",
     title: "DocAudit AI: Arquitetura em 3 Camadas para Auditoria Fiscal com Gemini e Python",
     excerpt:
       "Sistemas financeiros com LLMs falham silenciosamente quando confiam apenas no modelo. O DocAudit AI separa a extração multimodal probabilística (Gemini + Structured Outputs) de um motor determinístico em Python (módulo 11 de CNPJ, conciliação e Evals) com revisão Human-in-the-Loop.",
     githubUrl: "https://github.com/DamascoBruno/docaudit-ai",
-    liveUrl: "https://backend-damasczz.vercel.app/",
+    liveUrl: "https://docauditai.vercel.app",
   },
   commitments: [
     {
@@ -177,11 +178,11 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       "Plataforma full-stack de extração e auditoria fiscal com Google Gemini, motor determinístico em Python e revisão Human-in-the-Loop.",
     description:
-      "Sistema em 3 camadas que separa a extração multimodal probabilística (Google Gemini + Pydantic v2 Structured Outputs com score de confiança e observabilidade de tokens/custo) de um motor determinístico em Python (validação de CNPJ módulo 11, conciliação matemática e consistência de datas). Inclui filas assíncronas ARQ + Redis, storage S3/MinIO, suíte de Evals automatizados (6/6 cenários) e trilha de auditoria imutável.",
+      "Sistema em 3 camadas que separa a extração multimodal probabilística (Google Gemini + Pydantic v2 Structured Outputs com score de confiança e observabilidade de tokens/custo) de um motor determinístico em Python (validação de CNPJ módulo 11, conciliação matemática e consistência de datas). Inclui filas assíncronas ARQ + Redis, storage S3/MinIO, suíte de Evals automatizados (7/7 cenários) e trilha de auditoria imutável.",
     tags: ["Python", "FastAPI", "Google Gemini", "Pydantic v2", "ARQ + Redis", "Next.js"],
     coreFocus: "Separação entre extração probabilística por LLM e auditoria determinística de regras fiscais.",
     githubUrl: "https://github.com/DamascoBruno/docaudit-ai",
-    liveUrl: "https://backend-damasczz.vercel.app/",
+    liveUrl: "https://docauditai.vercel.app",
     image: "/images/proj-docaudit.png",
     featured: true,
   },

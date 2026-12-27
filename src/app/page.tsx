@@ -33,19 +33,19 @@ export default function HomePage() {
             {/* Left Vertical Scroll Cue */}
             <a
               href="#projetos-ativos"
-              className="hidden xl:flex flex-col items-center gap-3 absolute left-4 bottom-8 text-black hover:text-crimson-600 transition-colors"
+              className="hidden xl:flex flex-col items-center gap-3 absolute left-3.5 top-1/2 -translate-y-1/2 text-black hover:text-crimson-600 transition-colors"
             >
               <span
-                className="font-mono text-[10px] uppercase tracking-[0.35em] font-bold"
+                className="font-mono text-[10px] uppercase tracking-[0.28em] font-bold whitespace-nowrap"
                 style={{ writingMode: "vertical-rl", transform: "rotate(180deg)" }}
               >
                 Explorar Projetos
               </span>
-              <span className="w-[2px] h-14 bg-black" />
+              <span className="w-[2px] h-12 bg-black" />
               <ArrowDown className="w-3.5 h-3.5" />
             </a>
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center xl:pl-8">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center xl:pl-10">
               {/* Left Text Block */}
               <div className="lg:col-span-7 space-y-6">
                 {/* Skewed Role Badge */}
@@ -105,10 +105,19 @@ export default function HomePage() {
                       href={PROFILE.resumePath}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 bg-white text-black border-2 border-black px-5 py-2.5 font-mono text-xs font-bold uppercase tracking-[0.2em] hover:bg-neutral-100 transition-colors"
+                      className="inline-flex items-center gap-2 bg-white text-black border-2 border-black px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-[0.18em] hover:bg-neutral-100 transition-colors"
                     >
                       <FileText className="w-4 h-4 text-crimson-600" />
-                      <span>CURRÍCULO PDF</span>
+                      <span>CV (PT)</span>
+                    </a>
+                    <a
+                      href={PROFILE.resumeEnPath}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 bg-white text-black border-2 border-black px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-[0.18em] hover:bg-neutral-100 transition-colors"
+                    >
+                      <FileText className="w-4 h-4 text-black" />
+                      <span>RESUME (EN)</span>
                     </a>
                   </div>
                 </div>
